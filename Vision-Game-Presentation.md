@@ -8,4 +8,5 @@ Eye see you
 * The glasses are colour coded. 
 * There are 3 different coloured platforms and glasses.(Green)(Blue)(Pink)
 * Each different coloured platform leads to a different piece that has to be collected.
-Tere is some sort of inspiration form the game Fireboy and Icegirl.
+
+There is some sort of inspiration form the game Fireboy and Icegirl.
