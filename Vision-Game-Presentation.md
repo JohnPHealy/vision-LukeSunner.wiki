@@ -7,3 +7,4 @@ Eye see you
 * The player will have the ability to see different coloured platforms with different glasses.
 * The glasses are colour coded. 
 * There are 3 different coloured platforms and glasses.
+* Each different coloured platform leads to a different piece that has to be collected.
