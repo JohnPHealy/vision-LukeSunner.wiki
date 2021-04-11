@@ -12,5 +12,6 @@ Eye see you
 There is some sort of inspiration form the game Fireboy and Icegirl.
 ## Picture example
 ![](https://github.com/JohnPHealy/vision-LukeSunner/blob/main/Presentation/Example%20of%20vision.jpg)
+
 Each key piece will also have a set of glasses that the player can use to see the other platforms.
 The different coloured platforms will appear as shown above in the diagram.
