@@ -2,4 +2,5 @@
 ## Name of game
 Eye see you
 ## Concept of the game
-This game is a 2D platformer 
+* In this 2D platformer the player will have to manoeuvre around the level based off vision. 
+* The player will have to travel to three different parts of the level to collect all the pieces of the missing key to open the door. 
